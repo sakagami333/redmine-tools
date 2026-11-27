@@ -19,6 +19,7 @@
 | [header-links.js](header-links.js) | JavaScript | ヘッダーに、よく使うカスタムクエリへのリンクを追加する |
 | [issue-subject-tooltip.js](issue-subject-tooltip.js) | JavaScript | 省略表示した題名に、マウスを乗せると全文を表示する |
 | [external-link-button.js](external-link-button.js) | JavaScript | 編集ツールバーの「Wikiページへのリンク」を、`[文字](URL)` を入れる外部リンクのボタンに置き換える |
+| [collapse-macro-button.js](collapse-macro-button.js) | JavaScript | 編集ツールバーの、コードハイライト(`</>`)の右に、折りたたみ(展開)マクロ `{{collapse(…)}}` を入れるボタンを追加する |
 
 ## design.css の内容
 
@@ -37,5 +38,5 @@
 
 ## Redmine 7.0 で気をつけること
 
-- View customize の「全ページのヘッダ」のスクリプトは、Redmine の編集ツールバー(jsToolBar)より**先に**読み込まれる。ツールバーを変える場合は、表示されたあとのボタンを書き換える必要がある(external-link-button.js はこの方式)。
+- View customize の「全ページのヘッダ」のスクリプトは、Redmine の編集ツールバー(jsToolBar)より**先に**読み込まれる。ツールバーを変える場合は、表示されたあとのボタンを書き換えたり、足したりする必要がある(external-link-button.js・collapse-macro-button.js はこの方式。後から開く編集欄にも対応)。
 - 7.0 ではヘッダーの構造が変わったため、`#top-menu>ul` のような直下を前提にした指定は効かない(header-links.js は「ヘルプ」のリンクを手がかりにメニューを探す方式)。

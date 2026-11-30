@@ -20,6 +20,7 @@
 | [issue-subject-tooltip.js](issue-subject-tooltip.js) | JavaScript | 省略表示した題名に、マウスを乗せると全文を表示する |
 | [external-link-button.js](external-link-button.js) | JavaScript | 編集ツールバーの「Wikiページへのリンク」を、`[文字](URL)` を入れる外部リンクのボタンに置き換える |
 | [collapse-macro-button.js](collapse-macro-button.js) | JavaScript | 編集ツールバーの、コードハイライト(`</>`)の右に、折りたたみ(展開)マクロ `{{collapse(…)}}` を入れるボタンを追加する |
+| [paste-image-width.js](paste-image-width.js) | JavaScript | クリップボードから貼り付けた画像の表示幅を、元画像のpx指定から 80% に変える |
 
 ## design.css の内容
 
